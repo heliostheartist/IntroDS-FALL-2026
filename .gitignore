@@ -1,0 +1,19 @@
+# Large source datasets and generated data products
+/data/draft/
+/data/*.csv
+/data/cleaned/
+/data/samples_5000/
+
+# Python and experiment artifacts
+__pycache__/
+*.py[cod]
+*.log
+*.pt
+*.pth
+*.ckpt
+
+# Editor temporary files
+.*.swp
+.*.swo
+~$*
+reports/.~lock.*
